@@ -22,6 +22,11 @@ const sponsorData = [
   { file: 'pojok-event.png', name: 'Pojok Event', category: 'media' },
   { file: 'pusat-info-lomba.png', name: 'Pusat Info Lomba', category: 'media' },
   { file: 'tekno-event.png', name: 'Tekno Event', category: 'media' },
+  { file: 'Logo-eventpelajar.png', name: 'Event Pelajar', category: 'media' },
+  { file: 'Logo-LombaUIUX.png', name: 'Lomba UIUX', category: 'media' },
+  { file: 'Logo-LombaTekno.png', name: 'Lomba Tekno', category: 'media' },
+  { file: 'Logo-TeknoEventCampus25.png', name: 'Tekno Event Campus25', category: 'media' },
+
 
   // Komunitas Teknologi
   { file: 'google-development-group.png', name: 'Google Dev Group', category: 'komunitas' },
@@ -38,6 +43,9 @@ const sponsorData = [
   { file: 'hmp-mikroptik-uns.png', name: 'HMP Mikroptik UNS', category: 'organisasi' },
   { file: 'hmpsi-uin-saizu.png', name: 'HMPSI UIN Saizu', category: 'organisasi' },
   { file: 'hmtif-unisula.png', name: 'HMTIF Unisula', category: 'organisasi' },
+  { file: 'Logo-HMJ-MTK.png', name: 'HMJ Matematika UIN Walisongo', category: 'organisasi' },
+  { file: 'Logo-HMJ-KIMIA.png', name: 'HMJ Kimia UIN Walisongo', category: 'organisasi' },
+  { file: 'Logo-HMJ-Fisika.jpg', name: 'HMJ Fisika UIN Walisongo', category: 'organisasi' },
   // Official Sponsors
   { file: 'burjo-pantry.jpg', name: 'Burjo Pantry', category: 'sponsor' },
   { file: 'cv-mata-hati-chakra-hadi-rasa.jpg', name: 'CV. Mata Hati Chakra Hadi Rasa', category: 'sponsor' },
